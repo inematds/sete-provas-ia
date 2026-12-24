@@ -36,6 +36,36 @@ Idiomas: `pt`, `en`, `es`. Las imágenes y el video son opcionales en todos los 
 
 **Necesitas:** Python 3 (sin bibliotecas extra) y, de preferencia, Chrome o Chromium, que el evaluador usa para abrir la página oculta y leer los números que calcula el JavaScript; sin él, esos números pasan a AVISO. En Windows, usa `py` en lugar de `python3`. Sin git: "Code › Download ZIP". La **semilla** es un número fijo que hace que los datos salgan siempre iguales, por eso las respuestas nunca cambian. Los nombres de archivo y las columnas del CSV quedan en portugués a propósito, y los mensajes del evaluador están en portugués.
 
+## Cuánto cuesta
+
+La guía, los prompts, los datos y el evaluador son gratuitos. Para probar una IA, usas la cuenta que ya tienes en ella, y cada tarea gasta el límite de tu plan. El kit no cobra por uso ni pide clave. Si vas a suscribirte a una IA, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Lee el pedido que pegas y crea la entrega: página, panel, presentación o juego. Cada tarea gasta el límite del plan de la IA elegida.
+- **⚙️ Programa, sin IA:** Los scripts en Python preparan las carpetas y revisan las entregas en tu computadora, sin gastar IA. Chrome ayuda a leer los números.
+- **🔌 Servicio externo:** El kit no llama a ninguna. El generador de imagen o video es opcional y puede cobrar por uso, según el servicio que conectes.
+
+## Qué incluye el kit
+
+Este kit te ayuda a comparar IAs o personas en el mismo trabajo, con tareas listas, datos iguales para todos y una ficha de puntuación, y así elegir con base en lo que entregó cada una. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[7 tareas para agente de IA](prompts/pt/agente/)**: piden una entrega completa a la IA que trabaja en una carpeta de la computadora, con reglas y un informe al final.
+- **[7 tareas para ventana de chat](prompts/pt/chat/)**: piden la página completa en una sola respuesta; cuando la prueba usa datos, ya van incluidos en el texto.
+- **[7 briefings para personas](prompts/pt/pessoa/)**: pasan el mismo trabajo a alguien del equipo, con tiempo sugerido, perfil y forma de evaluación.
+- **[Evaluador automático](kit/avaliar.py)**: revisa señales básicas de la entrega y muestra aciertos, avisos, fallas y un marcador. No juzga la estética.
+- **[Ficha de 10 puntos](avaliar/ficha.es.md)**: orienta tu puntuación en cinco criterios, con la parte difícil de cada prueba y espacio para tiempo y costo.
+- **[Preparador de carpetas](kit/preparar.py)**: crea la carpeta de cada agente o persona, ya con la tarea y los datos que usa la prueba.
+
+**Lo que viene incluido**
+
+- **[Datos con trampas](dados/es)**: traen ventas con errores a propósito y notas de reunión confusas, para poner a prueba la atención de quien hace el trabajo.
+- **[Respuestas correctas](dados/gabarito.json)**: muestran los totales correctos de las ventas, los errores sembrados y los números que la presentación no puede usar.
+- **[Limpiador de referencia](kit/limpar.py)**: corrige la hoja de cálculo de ventas sin IA y muestra las correcciones, la facturación y el total por tienda.
+- **[Ejemplos de una prueba real](exemplos/chat-sonnet/)**: muestran el panel y la presentación que entregó una IA de chat, con la página y la captura de pantalla.
+- **[Tareas en inglés y español](prompts/es)**: repiten las siete pruebas, en los tres formatos, para quienes trabajan en otro idioma.
+- **[Generadores del kit](kit/)**: rehacen los datos y las tareas cuando cambias la base, y verifican que todo esté actualizado.
+
 ## El proceso, de principio a fin
 
 | # | Paso | Comando | Quién lo hace |

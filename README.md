@@ -36,6 +36,36 @@ Idiomas: `pt`, `en`, `es`. Imagem e vídeo são opcionais em todas as formas: qu
 
 **Precisa de:** Python 3 (sem bibliotecas extras) e, de preferência, Chrome ou Chromium, que o avaliador usa para abrir a página escondido e ler os números calculados pelo JavaScript; sem ele, esses números viram AVISO. No Windows, troque `python3` por `py`. Sem git: botão "Code › Download ZIP". A **semente** é um número fixo que faz os dados saírem sempre iguais, por isso o gabarito nunca muda.
 
+## Quanto custa
+
+O guia, os prompts, os dados e o avaliador são gratuitos. Para testar uma IA, você usa a conta que já tem nela, e cada prova gasta o limite do seu plano. O kit não cobra por uso nem pede chave. Se for assinar uma IA, confira o preço no site oficial.
+
+- **🧠 IA:** Lê o pedido que você cola e cria a entrega: página, painel, apresentação ou jogo. Cada prova gasta o limite do plano da IA escolhida.
+- **⚙️ Programa, sem IA:** Os scripts em Python preparam as pastas e conferem as entregas no seu computador, sem gastar IA. O Chrome ajuda a ler os números.
+- **🔌 Serviço externo:** O kit não chama nenhuma. Gerador de imagem ou vídeo é opcional e pode cobrar por uso, conforme o serviço que você ligar.
+
+## O que vem no kit
+
+Este kit serve para comparar IAs ou pessoas no mesmo trabalho, com pedidos prontos, dados iguais para todos e uma ficha de notas, e assim escolher com base no que cada uma entregou. Para isso, você recebe:
+
+**As peças principais**
+
+- **[7 pedidos para agente de IA](prompts/pt/agente/)**: pedem uma entrega completa à IA que trabalha numa pasta do computador, com regras e relato no fim.
+- **[7 pedidos para janela de chat](prompts/pt/chat/)**: pedem a página inteira numa só resposta; quando a prova usa dados, eles já vão no texto.
+- **[7 briefings para pessoas](prompts/pt/pessoa/)**: passam o mesmo trabalho a alguém da equipe, com tempo sugerido, perfil e forma de avaliação.
+- **[Avaliador automático](kit/avaliar.py)**: confere sinais básicos da entrega e mostra acertos, avisos, falhas e um placar. Não julga a beleza.
+- **[Ficha de 10 pontos](avaliar/ficha.md)**: orienta a sua nota em cinco critérios, com a parte difícil de cada prova e espaço para tempo e custo.
+- **[Preparador de pastas](kit/preparar.py)**: cria a pasta de cada agente ou pessoa, já com o pedido e os dados que a prova usa.
+
+**O que vem junto**
+
+- **[Dados com armadilhas](dados/)**: trazem vendas com erros de propósito e notas de reunião confusas, para testar a atenção de quem faz.
+- **[Gabarito](dados/gabarito.json)**: mostra os totais certos das vendas, os erros plantados e os números que a apresentação não pode usar.
+- **[Limpador de referência](kit/limpar.py)**: corrige a planilha de vendas sem IA e mostra os consertos, o faturamento e o total por loja.
+- **[Exemplos de um teste real](exemplos/chat-sonnet/)**: mostram o painel e a apresentação que uma IA de chat entregou, com a página e a imagem da tela.
+- **[Pedidos em inglês e espanhol](prompts/)**: repetem as sete provas, nas três formas, para quem trabalha em outro idioma.
+- **[Geradores do kit](kit/)**: refazem os dados e os pedidos quando você muda a base, e conferem se está tudo atualizado.
+
 ## O processo, do início ao fim
 
 | # | Passo | Comando | Quem faz |

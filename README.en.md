@@ -36,6 +36,36 @@ Languages: `pt`, `en`, `es`. Images and video are optional in all forms: those w
 
 **You need:** Python 3 (no extra libraries) and, ideally, Chrome or Chromium, which the checker uses to open the page hidden and read the numbers the JavaScript calculates; without it, those numbers become AVISO (warning). On Windows, use `py` instead of `python3`. No git: "Code › Download ZIP". The **seed** is a fixed number that makes the data come out the same every time, so the answer key never changes. File names and CSV columns stay in Portuguese on purpose, and the checker messages are in Portuguese.
 
+## How much it costs
+
+The guide, the prompts, the data, and the evaluator are free. To test an AI, you use the account you already have with it, and each test counts against your plan's limit. The kit doesn't charge per use or ask for a key. If you're going to subscribe to an AI, check the price on its official website.
+
+- **🧠 AI:** Reads the request you paste and creates the deliverable: a page, dashboard, presentation, or game. Each test counts against the limit of the plan for the AI you choose.
+- **⚙️ Software, no AI:** The Python scripts set up the folders and check the deliverables on your computer, without using any AI. Chrome helps read the numbers.
+- **🔌 External service:** The kit doesn't call any. An image or video generator is optional and may charge per use, depending on the service you connect.
+
+## What’s in the kit
+
+This kit helps you compare AIs or people on the same work, with ready-made requests, the same data for everyone, and a scorecard, so you can choose based on what each one delivered. Here’s what you get:
+
+**The main pieces**
+
+- **[7 requests for an AI agent](prompts/pt/agente/)**: ask the AI that works in a folder on your computer for a complete deliverable, with rules and a report at the end.
+- **[7 requests for a chat window](prompts/pt/chat/)**: ask for the whole page in a single response; when the test uses data, it's already in the text.
+- **[7 briefs for people](prompts/pt/pessoa/)**: hand the same work to someone on your team, with suggested time, profile, and evaluation method.
+- **[Automatic evaluator](kit/avaliar.py)**: checks basic signs of the deliverable and shows passes, warnings, failures, and a score. It doesn't judge how good it looks.
+- **[10-point scorecard](avaliar/ficha.en.md)**: guides your scoring across five criteria, with the hard part of each test and space for time and cost.
+- **[Folder setup tool](kit/preparar.py)**: creates the folder for each agent or person, already containing the request and the data the test uses.
+
+**What's included**
+
+- **[Data with traps](dados/en)**: include sales with deliberate errors and messy meeting notes, to test the attention of whoever does the work.
+- **[Answer key](dados/gabarito.json)**: shows the correct sales totals, the planted errors, and the numbers the presentation can't use.
+- **[Reference cleaner](kit/limpar.py)**: fixes the sales spreadsheet without AI and shows the fixes, the revenue, and the total per store.
+- **[Examples from a real test](exemplos/chat-sonnet/)**: show the dashboard and the presentation a chat AI delivered, with the page and the screenshot.
+- **[Requests in English and Spanish](prompts/en)**: repeat the seven tests, in all three formats, for those who work in another language.
+- **[Kit generators](kit/)**: rebuild the data and the requests when you change the dataset, and check that everything is up to date.
+
 ## The process, start to finish
 
 | # | Step | Command | Who does it |

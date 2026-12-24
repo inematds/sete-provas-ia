@@ -99,7 +99,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <style>
   .prova{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:18px;min-width:0}
   .prova-top{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px}
@@ -164,7 +164,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>Son siete tareas listas para copiar: una página de ventas, un panel de ventas, una presentación, un explicativo animado, un editor de fotos, un juego 3D y una central de agentes. Cada tarea viene en tres formatos: para un agente que trabaja en una carpeta (Claude Code, Codex, Cursor), para una ventana de chat (Agnes, ChatGPT, Gemini) y como briefing para una persona, sin IA. Sirven para comparar modelos, elegir una herramienta o capacitar a un equipo. El kit incluye los datos, las respuestas correctas y el evaluador por script; para usarlo, solo hay que copiar el texto. Para el evaluador se necesita Python 3.</p>
 </div></section><section id="video" data-gv-secao hidden><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Videos</p><h2>Mira el proyecto en video</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -1001,6 +1001,57 @@ Archivo principal: `central.html`, que se abre con dos clics. Si necesitas un se
 Ficha de 10 puntos (avaliar/ficha.es.md): funciona, la parte difícil, esmero, honestidad y reglas.
 </pre></div></article>
 <!--/PROVAS-->
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, los prompts, los datos y el evaluador son gratuitos. Para probar una IA, usas la cuenta que ya tienes en ella, y cada tarea gasta el límite de tu plan. El kit no cobra por uso ni pide clave. Si vas a suscribirte a una IA, revisa el precio en el sitio oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Lee el pedido que pegas y crea la entrega: página, panel, presentación o juego. Cada tarea gasta el límite del plan de la IA elegida.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>Los scripts en Python preparan las carpetas y revisan las entregas en tu computadora, sin gastar IA. Chrome ayuda a leer los números.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>El kit no llama a ninguna. El generador de imagen o video es opcional y puede cobrar por uso, según el servicio que conectes.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Elegir la tarea y el formato: agente, chat o persona</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Preparar una carpeta con el pedido y los datos para cada competidor</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Pegar el pedido en la IA y recibir la entrega</td><td data-l="Quién lo hace">🧠 IA que tú elijas</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Crear imágenes o video para la entrega (opcional)</td><td data-l="Quién lo hace">🔌 generador que ya tengas conectado</td><td data-l="Qué gasta">puede cobrar por uso</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Revisar la entrega con el evaluador</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Usar la entrega durante 5 minutos y llenar la ficha</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">El gasto crece con el número de tareas y de IA comparadas; la ficha tiene un campo para anotar el costo de cada una.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a comparar IAs o personas en el mismo trabajo, con tareas listas, datos iguales para todos y una ficha de puntuación, y así elegir con base en lo que entregó cada una. Para eso, recibes todo lo que está en la lista de abajo. Las tareas son textos para copiar y usar en la IA que ya tienes; los programas se ejecutan en tu computadora y necesitan Python 3.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>7 tareas para agente de IA</strong><span>piden una entrega completa a la IA que trabaja en una carpeta de la computadora, con reglas y un informe al final.</span></div></li>
+<li><div><strong>7 tareas para ventana de chat</strong><span>piden la página completa en una sola respuesta; cuando la prueba usa datos, ya van incluidos en el texto.</span></div></li>
+<li><div><strong>7 briefings para personas</strong><span>pasan el mismo trabajo a alguien del equipo, con tiempo sugerido, perfil y forma de evaluación.</span></div></li>
+<li><div><strong>Evaluador automático</strong><span>revisa señales básicas de la entrega y muestra aciertos, avisos, fallas y un marcador. No juzga la estética.</span></div></li>
+<li><div><strong>Ficha de 10 puntos</strong><span>orienta tu puntuación en cinco criterios, con la parte difícil de cada prueba y espacio para tiempo y costo.</span></div></li>
+<li><div><strong>Preparador de carpetas</strong><span>crea la carpeta de cada agente o persona, ya con la tarea y los datos que usa la prueba.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Datos con trampas</strong><span>traen ventas con errores a propósito y notas de reunión confusas, para poner a prueba la atención de quien hace el trabajo.</span></div></li>
+<li><div><strong>Respuestas correctas</strong><span>muestran los totales correctos de las ventas, los errores sembrados y los números que la presentación no puede usar.</span></div></li>
+<li><div><strong>Limpiador de referencia</strong><span>corrige la hoja de cálculo de ventas sin IA y muestra las correcciones, la facturación y el total por tienda.</span></div></li>
+<li><div><strong>Ejemplos de una prueba real</strong><span>muestran el panel y la presentación que entregó una IA de chat, con la página y la captura de pantalla.</span></div></li>
+<li><div><strong>Tareas en inglés y español</strong><span>repiten las siete pruebas, en los tres formatos, para quienes trabajan en otro idioma.</span></div></li>
+<li><div><strong>Generadores del kit</strong><span>rehacen los datos y las tareas cuando cambias la base, y verifican que todo esté actualizado.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="guia"><div class="wrap">

@@ -99,7 +99,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <style>
   .prova{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:18px;min-width:0}
   .prova-top{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px}
@@ -164,7 +164,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>São sete pedidos de trabalho prontos para copiar: uma página de venda, um painel de vendas, uma apresentação, um explicativo animado, um editor de fotos, um jogo 3D e uma central de agentes. Cada pedido vem em três formas: para um agente que trabalha numa pasta (Claude Code, Codex, Cursor), para uma janela de chat (Agnes, ChatGPT, Gemini) e como briefing para uma pessoa, sem IA nenhuma. Serve para comparar modelos, escolher ferramenta ou treinar uma equipe. Os dados, o gabarito e o avaliador por script vêm junto; para usar basta copiar o texto, e para o avaliador, ter Python 3.</p>
 </div></section><section id="video" data-gv-secao hidden><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Vídeos</p><h2>Veja o projeto em vídeo</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -1001,6 +1001,57 @@ Arquivo principal: `central.html`, que abre com dois cliques. Se você precisar 
 Ficha de 10 pontos (avaliar/ficha.md): funciona, a parte difícil, capricho, honestidade e regras.
 </pre></div></article>
 <!--/PROVAS-->
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, os prompts, os dados e o avaliador são gratuitos. Para testar uma IA, você usa a conta que já tem nela, e cada prova gasta o limite do seu plano. O kit não cobra por uso nem pede chave. Se for assinar uma IA, confira o preço no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Lê o pedido que você cola e cria a entrega: página, painel, apresentação ou jogo. Cada prova gasta o limite do plano da IA escolhida.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Os scripts em Python preparam as pastas e conferem as entregas no seu computador, sem gastar IA. O Chrome ajuda a ler os números.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>O kit não chama nenhuma. Gerador de imagem ou vídeo é opcional e pode cobrar por uso, conforme o serviço que você ligar.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Escolher a prova e a forma: agente, chat ou pessoa</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Preparar uma pasta com o pedido e os dados para cada concorrente</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Colar o pedido na IA e receber a entrega</td><td data-l="Quem faz">🧠 IA que você escolher</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Criar imagens ou vídeo para a entrega (opcional)</td><td data-l="Quem faz">🔌 gerador que você já tiver ligado</td><td data-l="O que gasta">pode cobrar por uso</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Conferir a entrega com o avaliador</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Usar a entrega por 5 minutos e preencher a ficha</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O gasto cresce com o número de provas e de IAs comparadas; a ficha tem um campo para anotar o custo de cada uma.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para comparar IAs ou pessoas no mesmo trabalho, com pedidos prontos, dados iguais para todos e uma ficha de notas, e assim escolher com base no que cada uma entregou. Para isso, você recebe tudo o que está na lista abaixo. Os pedidos são textos para copiar e usar na IA que você já tem; os programas rodam no seu computador e precisam de Python 3.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>7 pedidos para agente de IA</strong><span>pedem uma entrega completa à IA que trabalha numa pasta do computador, com regras e relato no fim.</span></div></li>
+<li><div><strong>7 pedidos para janela de chat</strong><span>pedem a página inteira numa só resposta; quando a prova usa dados, eles já vão no texto.</span></div></li>
+<li><div><strong>7 briefings para pessoas</strong><span>passam o mesmo trabalho a alguém da equipe, com tempo sugerido, perfil e forma de avaliação.</span></div></li>
+<li><div><strong>Avaliador automático</strong><span>confere sinais básicos da entrega e mostra acertos, avisos, falhas e um placar. Não julga a beleza.</span></div></li>
+<li><div><strong>Ficha de 10 pontos</strong><span>orienta a sua nota em cinco critérios, com a parte difícil de cada prova e espaço para tempo e custo.</span></div></li>
+<li><div><strong>Preparador de pastas</strong><span>cria a pasta de cada agente ou pessoa, já com o pedido e os dados que a prova usa.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Dados com armadilhas</strong><span>trazem vendas com erros de propósito e notas de reunião confusas, para testar a atenção de quem faz.</span></div></li>
+<li><div><strong>Gabarito</strong><span>mostra os totais certos das vendas, os erros plantados e os números que a apresentação não pode usar.</span></div></li>
+<li><div><strong>Limpador de referência</strong><span>corrige a planilha de vendas sem IA e mostra os consertos, o faturamento e o total por loja.</span></div></li>
+<li><div><strong>Exemplos de um teste real</strong><span>mostram o painel e a apresentação que uma IA de chat entregou, com a página e a imagem da tela.</span></div></li>
+<li><div><strong>Pedidos em inglês e espanhol</strong><span>repetem as sete provas, nas três formas, para quem trabalha em outro idioma.</span></div></li>
+<li><div><strong>Geradores do kit</strong><span>refazem os dados e os pedidos quando você muda a base, e conferem se está tudo atualizado.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="guia"><div class="wrap">
